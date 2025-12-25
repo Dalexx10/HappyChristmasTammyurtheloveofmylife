@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Navidad ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #32cd32;
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+        }
+
+        /* Contenedor */
+        .container {
+            margin: 40px;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Luces navideñas parpadeantes */
+        .lights {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            border: 15px solid transparent;
+            animation: blink 2s infinite alternate;
+            z-index: 0;
+        }
+
+        .lights::before {
+            content: "";
+            position: absolute;
+            inset: -15px;
+            border-radius: 25px;
+            background: repeating-linear-gradient(
+                90deg,
+                yellow 0 20px,
+                red 20px 40px,
+                blue 40px 60px,
+                green 60px 80px
+            );
+            -webkit-mask:
+                linear-gradient(#000 0 0) content-box,
+                linear-gradient(#000 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            padding: 15px;
+        }
+
+        @keyframes blink {
+            0%   { opacity: 1; }
+            50%  { opacity: 0.4; }
+            100% { opacity: 1; }
+        }
+
+        /* Fotos */
+        .photos {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .photos img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 4px solid #ffffff;
+        }
+
+        /* Texto */
+        .text {
+            line-height: 1.7;
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Luces -->
+<div class="lights"></div>
+
+<!-- Música -->
+<audio id="music" autoplay loop>
+    <source src="navidad.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio HTML5.
+</audio>
+
+<div class="container">
+    <h1>🎄 Feliz Navidad, Mi Amor ❤️</h1>
+
+    <!-- Fotos -->
+    <div class="photos">
+        <img src="f1.jpeg" alt="Foto 1">
+        <img src="f2.jpeg" alt="Foto 2">
+        <img src="f3.jpeg" alt="Foto 3">
+    </div>
+
+    <!-- Texto -->
+    <div class="text">
+        Happy Chtristmas Mi vida hermosa, hoy es una fecha muy espacial, porque es una fecha que hace sentirme agradecido y esa gratitud se ve muy reflejada en mi sentir en ti. Amoooor mío espero pases unaaa muy Feliz Navidad, con toda tu familia y espero todos estén muy muy bien, que tengan una feliz navidad, que es imposible que no la tengan.
+
+        Porque los esta acompañando Tammy Acosta Bedolla, mi amorcito la niña de ojitos hermoso, la niña que ilumina mi vida, que hace todo algo hermoso, que resalta la luz y la bondad de las personas, porque en tu corazón solo existe esa pureza mi vida y eso es lo que hace que el mundo sea un lugar mejor, con tu existencia lo mejora todo, el Oxigeno y tu hacen que este mundo sea habitable.
+
+        En esta navidad, donde estamos lejos pero también estamos cerca, porque la cercanía de nuestras almas y de nuestros corazones hace que se sienta menor la distancia entre nuestros cuerpos.
+
+        Porque si pudiera medir mi amor por ti tendríamos que usar gugo, el termino matemático de usar números exponenciales que tienden al infinito. Pero en la tierra serian 96km, que es la distancia en la que me encuentro apartado de ti, porque tu significas todo para mi, porque eres el inicio y el fin de todas las cosas.
+
+        Eres mi causa, mi razón y mi perdición, porque cuando Octavio Paz dijo “al enamorarnos escogemos nuestra fatalidad” pienso que se refería a esto. Hoy en navidad entiendo que no es fatalidad, es esperanza.
+
+        Porque contigo todo se torna más bello, se torna feliz. Tus palabras me brindan calma, paz, amor y esperanza. Porque cuando veo tus ojos, se que todo estará bien, se que tendremos un futuro prospero CONTIGOO.
+
+        Amor mio, te deseo una increíble navidad, recuerda lo valiosa, maravillosa, grandiosa y magnifica que eres. Eres la mejor novia del mundo.
+
+        Amore mio, vamos a estar juntos para siempre, vamos a casarnos, vivir juntos, viajar por el mundo, vivir en Suecia, Estocolmo.
+
+        <strong>SOMOS PER SEMPRE ❤️</strong>
+    </div>
+</div>
+
+<script>
+    // Activar música tras la primera interacción
+    document.addEventListener("click", () => {
+        const music = document.getElementById("music");
+        music.volume = 0.5;
+        music.play();
+    }, { once: true });
+</script>
+
+</body>
+</html>
+g
